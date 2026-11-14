@@ -1,0 +1,12 @@
+@import "main.css";
+
+section{
+	min-height: 500px;
+}
+
+aside > object{
+	margin-left: 2%;
+	height: 95%;
+	width: 98%;
+	border-radius: 25px;
+}

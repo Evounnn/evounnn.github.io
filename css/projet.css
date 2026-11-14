@@ -1,0 +1,25 @@
+@import "main.css";
+
+section {
+	max-height: 50vh;
+	border-radius: 20px;
+}
+
+aside > img{
+	margin-left: 2%;
+	width: 98%;
+	border-radius: 25px;
+}
+
+article{
+	width: 100%;
+}
+
+article > h1{
+	text-align: center;
+}
+
+article > img{
+	display: flex;
+	justify-self:center;
+}

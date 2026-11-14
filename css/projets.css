@@ -1,0 +1,52 @@
+@import "main.css";
+
+#infosrc{
+	display: block;
+	text-align: center;
+	padding: 10px;
+}
+
+section:not(#infosrc){
+	display: block;
+	position: sticky;
+	min-height: 20vh;
+	text-align: center;
+}
+
+main button{
+	width: 100%;
+	position: absolute;
+	font-size: 2em;
+	z-index: 3;
+	margin-top: calc((20vh - 1em)/2);
+	cursor: pointer;
+	padding: 0;
+	background: none;
+	border: none;
+	color: whitesmoke;
+	left: 0;
+}
+
+.blackopacity{
+	z-index: 2;
+	border-radius: 50px;
+	position: absolute;
+	width: 100%;
+	min-height: 20vh;
+	opacity: 0.3;
+	background-color: black;
+}
+
+#VirusDefense{
+	background-image: url("../img/sae2.01.png");
+}
+
+#Echec{
+	background-image: url("../img/sae1.01.png");
+}
+
+.background{
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+}
