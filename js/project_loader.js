@@ -44,6 +44,7 @@ function imgSuiv(){
 }
 
 function loadProject(value){
+	image_current = 0;
 	switch(value){
 		case "BDRestauration":
 			$("#title").text("Base de données de chaine de restauration");
