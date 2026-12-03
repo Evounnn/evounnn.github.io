@@ -9,16 +9,11 @@ function apropos(){
 }
 
 function projets(){
-	$("main").load("html/projet.html section");
+	$("main").load("html/projets.html section");
 	$("#cssFile").attr("href","css/projets.css");
 }
 
-function virusDefense(){
-	$("main").load("html/projects/VirusDefense.html section");
-	$("#cssFile").attr("href","css/projet.css");
-}
-
-function echecs(){
-	$("main").load("html/projects/Echecs.html section");
+function projet(element){
+	$("main").load("html/projet.html section",function() {loadProject(element.value);});
 	$("#cssFile").attr("href","css/projet.css");
 }

@@ -10,3 +10,8 @@ aside > object{
 	width: 98%;
 	border-radius: 25px;
 }
+
+aside{
+	margin: 0;
+	margin-left: 20px;
+}

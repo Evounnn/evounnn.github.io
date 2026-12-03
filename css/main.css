@@ -7,6 +7,11 @@
 	--page-background-color: black !important;
 }
 
+html{
+	height: stretch;
+	width: stretch;
+}
+
 p{
 	font-size: 100%;
 }
@@ -14,18 +19,18 @@ p{
 body{
 	background-color: var(--page-background-color);
 	margin: 0;
-	/*overflow-y: scroll;*/
+	overflow-y: hidden;
+	height: stretch;
 }
 
 header{
-	position: fixed;
+	position: relative;
 	background-color: var(--header-background-color);
 	text-align: center;
 	padding: 10px;
 	color: whitesmoke;
-	margin-top: -5%;
-	width: 100%;
-
+	width: calc(100% - 20px);
+	height: 5%;
 }
 
 header button{
@@ -45,8 +50,9 @@ header button:hover{
 }
 
 main{
-	margin-top: 5%;
-	padding-inline: 20%;
+	padding-top: 1.5%;
+	overflow-y: scroll;
+	height: calc(89vh);
 }
 
 svg{
@@ -63,18 +69,28 @@ svg > g > path{
 
 section{
 	display: flex;
-	flex-direction: row-reverse;
+	flex-direction: column;
 	margin-bottom: 5%;
 	background-color: darkgrey;
 	border-radius: 50px;
+	margin-inline: 5px;
+}
+
+.desktop section{
+	flex-direction: row-reverse;
+	margin-inline: 20%;
 }
 
 article, aside{
 	vertical-align: middle;
 }
 
-article{
+article, aside{
 	margin: 20px;
+	width: calc(100% - 40px);
+}
+
+.desktop article{
 	width: calc(50% - 40px);
 }
 
@@ -86,7 +102,7 @@ article a{
 	color: blue;
 }
 
-aside{
+.desktop aside{
 	width: 50%;
 	display: flex;
    	align-items: center;

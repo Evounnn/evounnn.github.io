@@ -1,11 +1,11 @@
 @import "main.css";
 
-section{
+.desktop section{
 	flex-direction: row;
 }
 
 article, aside{
-	margin-left: 20px;
+	text-align: center;
 }
 
 aside a{

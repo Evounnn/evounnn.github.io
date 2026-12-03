@@ -16,15 +16,19 @@ section:not(#infosrc){
 main button{
 	width: 100%;
 	position: absolute;
-	font-size: 2em;
 	z-index: 3;
-	margin-top: calc((20vh - 1em)/2);
+
 	cursor: pointer;
 	padding: 0;
 	background: none;
 	border: none;
 	color: whitesmoke;
 	left: 0;
+	min-height: 20vh;
+}
+
+.desktop main button{
+	font-size: 2rem;
 }
 
 .blackopacity{
@@ -33,16 +37,33 @@ main button{
 	position: absolute;
 	width: 100%;
 	min-height: 20vh;
-	opacity: 0.3;
+	opacity: 0.6;
 	background-color: black;
 }
 
-#VirusDefense{
-	background-image: url("../img/sae2.01.png");
+#BDRestauration{
+	background-image: url("../img/BDRestauration/0.png");
 }
 
+
 #Echec{
-	background-image: url("../img/sae1.01.png");
+	background-image: url("../img/Echecs/0.png");
+}
+
+#LAMP{
+	background-image: url("../img/LAMP/0.png");
+}
+
+#MachineVirtuel{
+	background-image: url("../img/MachineVirtuel/0.png");
+}
+
+#RaspberryPi4{
+	background-image: url("../img/RaspberryPi4/0.png");
+}
+
+#VirusDefense{
+	background-image: url("../img/VirusDefense/0.png");
 }
 
 .background{

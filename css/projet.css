@@ -1,8 +1,9 @@
 @import "main.css";
 
 section {
-	max-height: 50vh;
-	border-radius: 20px;
+	max-height: 85vh;
+	border-radius: 20px 0 0 20px;
+	overflow-y: scroll;
 }
 
 aside > img{
@@ -11,15 +12,46 @@ aside > img{
 	border-radius: 25px;
 }
 
-article{
+article>*:last-child{
+	padding-bottom: 20px;
+}
+
+table{
 	width: 100%;
+}
+
+.desktop article{
+	width: calc(100% - 40px)!important;
 }
 
 article > h1{
 	text-align: center;
 }
 
-article > img{
+article img{
 	display: flex;
 	justify-self:center;
+	max-width: 720px;
+}
+
+article table{
+	height: 410px;
+}
+
+article table td:nth-child(odd){
+	width: 32px;
+}
+
+#imgPrec, #imgSuiv{
+	border: none;
+	border-radius: 80%;
+	background-color: rgba(0, 0, 0, 0.3);
+	width: 2em;
+	height: 2em;
+	cursor: pointer;
+}
+
+#links {
+    display: flex;
+    gap: 10px;
 }
