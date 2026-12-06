@@ -2,12 +2,11 @@
 
 .desktop section{
 	flex-direction: row;
+	padding-inline: 10%;
+	padding-block: 2.5%;
 }
 
-article, aside{
+section{
+	display: block;
 	text-align: center;
-}
-
-aside a{
-	color: blue;
 }

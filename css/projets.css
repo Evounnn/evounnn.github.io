@@ -6,18 +6,17 @@
 	padding: 10px;
 }
 
-section:not(#infosrc){
+.project-from-list{
 	display: block;
 	position: sticky;
 	min-height: 20vh;
 	text-align: center;
 }
 
-main button{
+.button-project-list{
 	width: 100%;
 	position: absolute;
 	z-index: 3;
-
 	cursor: pointer;
 	padding: 0;
 	background: none;
@@ -27,7 +26,7 @@ main button{
 	min-height: 20vh;
 }
 
-.desktop main button{
+.desktop .button-project-list{
 	font-size: 2rem;
 }
 
